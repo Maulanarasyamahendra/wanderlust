@@ -1,0 +1,35 @@
+:root {
+    --bs-body-font-family: 'Poppins', sans-serif;
+}
+.nav-link {
+    color:black;
+    transition: 0.3s;
+    font-family: 'Poppins', sans-serif;
+}
+.nav-link:hover {
+    color: #fec552 !important;
+}
+.btn-login {
+    background-color: #58B0BF;
+}
+.btn-login:hover {
+    background-color: #438b98;
+    transition: 0.3s;
+}
+.btn-Lihatdestinasi {
+    background-color: #FD7E03;
+}
+.btn-Lihatdestinasi:hover {
+    background-color: #bd5f01;
+    transition: 0.3s;
+}
+.auth-section {
+    min-height: 100vh;
+    background: url('../image/rajaampattt.jpg') no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
