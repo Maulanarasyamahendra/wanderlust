@@ -10,22 +10,22 @@
             @forelse($destinations as $destination)
             <div class="col-md-4 mb-4">
                 <div class="card h-100 shadow-sm hover-shadow">
-                    <img src="{{ asset('storage/' . $destination->image) }}" 
-                         class="card-img-top" 
+                    <img src="{{ asset('storage/' . $destination->image) }}"
+                         class="card-img-top"
                          alt="{{ $destination->name }}"
-                         style="height: 250px; object-fit: cover;">
-                    <div class="card-body">
+                         style="height: 250px; object-fit: cover; width: 100%;">
+                    <div class="card-body d-flex flex-column flex-grow-1">
                         <h5 class="card-title">{{ $destination->name }}</h5>
                         <p class="text-muted mb-2">
                             <i class="bi bi-geo-alt"></i> {{ $destination->location }}
                         </p>
-                        <p class="card-text">{{ Str::limit($destination->description, 100) }}</p>
-                        <div class="d-flex justify-content-between align-items-center mt-3">
+                        <p class="card-text mb-3">{{ Str::limit($destination->description, 100) }}</p>
+                        <div class="d-flex justify-content-between align-items-center mt-auto">
                             <span class="badge bg-primary">{{ $destination->price_range }}</span>
                         </div>
                     </div>
-                    <div class="card-footer bg-white border-top-0">
-                        <a href="{{ route('destinations.show', $destination->id) }}" 
+                    <div class="card-footer bg-white border-top-0 mt-auto">
+                        <a href="{{ route('destinations.show', $destination->id) }}"
                            class="btn btn-primary w-100">
                             <i class="bi bi-eye"></i> Lihat Detail
                         </a>
